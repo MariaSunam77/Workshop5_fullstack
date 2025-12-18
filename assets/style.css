@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.topbar{
+    color: white;
+    padding: 3px;
+}
+.logo {
+    display: inline-block;
+    font-size: 22px;
+    font-family: sans-serif;
+}
+
+
+header {
+    background-color: #734F96;
+    color: white;
+    padding: 20px;
+    font-family: arial;
+}
+/*title*/
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    display: inline-block;
+    float: right;
+}
+
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    display: inline;
+    margin-right: 30px;
+   align-items: center;
+}
+
+/* Links */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+
+}
+
+nav a:hover {
+    border: 1px solid white; 
+    background-color: #555;
+}
+
+#welcome{
+    font-size: 50px;
+    text-align: center;
+    font-family:arial ;
+    margin: 30px;
+    color:#734F96 ;
+}
+/*form*/
+.form_std{
+    border: 2px solid black;
+    border-radius:15px;
+    width:250px;
+     padding: 25px;
+    margin: 40px auto;
+}
+.field{
+  width: 50%;
+  padding:13px;
+  margin: 10px;
+  box-sizing: border-box;
+  align-items: center;
+  font-size: 18px;
+}
+.btn_sub{
+    margin: 10px;
+    padding:10px;
+    float: center;
+    color: white;
+    background-color:#734F96;
+
+}
+#register{
+    color: #734F96;
+    width: 200px;        
+    margin: 30px auto; 
+    text-align: center;
+    font-size: 25px;
+
+}
+
+
+/*fr upload file portion*/
+.mid-section{
+    border: 2px solid #734F96;
+    border-radius: 20px;
+    width:500px;
+     padding: 50px;
+    margin: 80px auto;
+    font-size: 20px;
+}
+/*student list*/
+#std_list{
+    color:#734F96;
+    margin:10px;
+    padding:10px;
+    font-size: 20px;
+    font-family: arial;
+}
+/* Footer */
+footer {
+    margin-top: 450px;
+    padding: 10px;
+    background-color: #EE82EE;
+    text-align: center;
+}

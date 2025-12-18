@@ -1,0 +1,39 @@
+[
+    {
+        "name": "maria",
+        "email": "maria@meme.com",
+        "skills": "It"
+    },
+    {
+        "name": "kusum",
+        "email": "kusum33@mail.com",
+        "skills": [
+            "hr",
+            "manager"
+        ]
+    },
+    {
+        "name": "Jinisha",
+        "email": "jinisha22@gmail.com",
+        "skills": [
+            "singer",
+            "dancer"
+        ]
+    },
+    {
+        "name": "Rashim",
+        "email": "rashim88@gmail.com",
+        "skills": [
+            "modelling",
+            " management"
+        ]
+    },
+    {
+        "name": "Aditri",
+        "email": "atri@gmail.com",
+        "skills": [
+            "Singer",
+            "guitarist"
+        ]
+    }
+]

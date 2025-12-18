@@ -1,0 +1,109 @@
+[
+    {
+        "name": "Lama",
+        "email": "LAMA@mail.com",
+        "skills": [
+            "racing",
+            "gaming"
+        ]
+    },
+    {
+        "name": "hari",
+        "email": "hari@mail.com",
+        "skills": [
+            "mountaineering",
+            "travel"
+        ]
+    },
+    {
+        "name": "ho",
+        "email": "hoo@m.com",
+        "skills": [
+            "k",
+            "m",
+            "n"
+        ]
+    },
+    {
+        "name": "qqq",
+        "email": "qqq@d.com",
+        "skills": [
+            "q",
+            "w",
+            "e"
+        ]
+    },
+    {
+        "name": "mmm",
+        "email": "mm@f.com",
+        "skills": [
+            "we",
+            "r",
+            "t"
+        ]
+    },
+    {
+        "name": "ddd",
+        "email": "dd@mail.com",
+        "skills": [
+            "teacher",
+            "singer"
+        ]
+    },
+    {
+        "name": "kelsang",
+        "email": "k@w.com",
+        "skills": [
+            "dance",
+            "sing"
+        ]
+    },
+    {
+        "name": "hi",
+        "email": "hi@we.com",
+        "skills": [
+            "cooking",
+            "travel"
+        ]
+    },
+    {
+        "name": "miley",
+        "email": "miley@we.com",
+        "skills": [
+            "frontend",
+            "backend"
+        ]
+    },
+    {
+        "name": "Malati",
+        "email": "malati@123.com",
+        "skills": [
+            "Teaching",
+            "Skating"
+        ]
+    },
+    {
+        "name": "Laila",
+        "email": "laila@mm.com",
+        "skills": [
+            "archery",
+            "painting"
+        ]
+    },
+    {
+        "name": "aish",
+        "email": "aish@ee.com",
+        "skills": [
+            "writing",
+            "poetry"
+        ]
+    },
+    {
+        "name": "Riya",
+        "email": "riya55@mail.com",
+        "skills": [
+            "Skating",
+            "Management"
+        ]
+    }
+]
